@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Page cache from interrupted downloads
+data/raw/.cache/
+
+# Build logs
+outputs/fetch_log.txt
+
+# Derived artefacts - about 90 MB, and every one of them rebuilds from the raw
+# CSVs in under a minute. The raw downloads ARE committed, so the whole thing is
+# reproducible on a clean clone without hitting the APIs again:
+#   python src/build_warehouse.py && python src/export_powerbi.py
+data/processed/*.db
+powerbi/data/*.csv
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Power BI working files
+*.pbix.bak
+~$*
+
+# Local README preview, not part of the project
+_preview.html
