@@ -1,0 +1,212 @@
+{
+  "generated_from": "IMF PortWatch, FRED, World Bank Pink Sheet",
+  "data_through": "2026-08-16",
+  "impact": {
+    "baseline_days": 2615,
+    "baseline_vessels_per_day": 75.0,
+    "baseline_tankers_per_day": 45.0,
+    "baseline_stdev": 19.3,
+    "crisis_days": 170,
+    "crisis_vessels_per_day": 6.0,
+    "crisis_tankers_per_day": 2.7,
+    "pct_drop_vessels": -91.9,
+    "pct_drop_ci_low": -93.4,
+    "pct_drop_ci_high": -90.3,
+    "pct_drop_tankers": -94.0,
+    "cumulative_lost_transits": 11722,
+    "worst_day_vessels": 0,
+    "by_period": [
+      {
+        "period_name": "Closure",
+        "period_type": "crisis",
+        "days": 109,
+        "avg_vessels": 3.963302752293578,
+        "avg_tankers": 1.6697247706422018,
+        "pct_vs_baseline": -94.71503044443372,
+        "lost_transits": 7742.0
+      },
+      {
+        "period_name": "Pre-crisis baseline",
+        "period_type": "baseline",
+        "days": 2615,
+        "avg_vessels": 74.99196940726577,
+        "avg_tankers": 44.98814531548757,
+        "pct_vs_baseline": 0.0,
+        "lost_transits": 0.0
+      },
+      {
+        "period_name": "Renewed closure",
+        "period_type": "crisis",
+        "days": 40,
+        "avg_vessels": 4.125,
+        "avg_tankers": 1.425,
+        "pct_vs_baseline": -94.49941102680211,
+        "lost_transits": 2835.0
+      },
+      {
+        "period_name": "Truce and partial reopening",
+        "period_type": "truce",
+        "days": 21,
+        "avg_vessels": 20.476190476190474,
+        "avg_tankers": 10.428571428571429,
+        "pct_vs_baseline": -72.69548907965257,
+        "lost_transits": 1145.0
+      }
+    ]
+  },
+  "diff_in_diff": {
+    "hormuz_pct_change": -91.9,
+    "control_pct_change": -0.6,
+    "excess_drop_vs_control": -91.3,
+    "alternative_pct_change": 0.8,
+    "by_role": [
+      {
+        "analysis_role": "alternative",
+        "baseline": 55.462460165710645,
+        "crisis": 55.90196078431372,
+        "pct_change": 0.7924290002461806,
+        "excess_vs_control": 1.4278713036066817
+      },
+      {
+        "analysis_role": "control",
+        "baseline": 155.7299098606938,
+        "crisis": 154.74033613445377,
+        "pct_change": -0.635442303360501,
+        "excess_vs_control": 0.0
+      },
+      {
+        "analysis_role": "focus",
+        "baseline": 74.99196940726577,
+        "crisis": 6.041176470588235,
+        "pct_change": -91.94423547169448,
+        "excess_vs_control": -91.30879316833398
+      }
+    ],
+    "biggest_faller": "Strait of Hormuz",
+    "biggest_riser": "Cape of Good Hope"
+  },
+  "event_study": {
+    "closure_date": "2026-02-28",
+    "baseline_mean": 75.0,
+    "days_to_50pct": 4,
+    "days_to_10pct": 7,
+    "trough_index": 0.0,
+    "trough_date": "2026-03-04",
+    "latest_index": 1.3,
+    "latest_date": "2026-08-16"
+  },
+  "replacement_cost": {
+    "tanker_voyages_lost_per_day": 42.3,
+    "pipeline_bypass_mbd": 6.8,
+    "pipeline_cover_pct_of_normal_flow": 33.5,
+    "voyages_needing_replacement_per_day": 38.9,
+    "extra_freight_cost_per_voyage_usd": 600000,
+    "daily_replacement_cost_usd_m": 23.3,
+    "monthly_replacement_cost_usd_m": 700.0,
+    "cumulative_replacement_cost_usd_bn": 3.97,
+    "extra_transit_days": 16,
+    "transit_time_increase_pct": 100.0,
+    "effective_fleet_capacity_loss_pct": 16.7,
+    "extra_insurance_per_vlcc_transit_usd": 250000,
+    "war_risk_premium_multiple": 3.2
+  },
+  "monte_carlo": {
+    "scenario_barrels_per_day": 50000,
+    "simulations": 50000,
+    "pre_crisis_brent": 66.03,
+    "peak_brent": 138.21,
+    "median_closure_days": 130.0,
+    "mean_cost_usd_m": 348.2,
+    "p50_cost_usd_m": 276.0,
+    "p90_cost_usd_m": 670.7,
+    "p95_cost_usd_m": 852.8,
+    "p99_cost_usd_m": 1322.4,
+    "cost_per_barrel_p50": 42.59,
+    "distribution": [
+      85225636.56380028,
+      111347445.6112765,
+      132720566.31412935,
+      152765161.56877756,
+      171838843.359454,
+      191391955.2313825,
+      211102757.65771875,
+      231251214.05777895,
+      252785435.95900494,
+      275988316.90095264,
+      301727637.200904,
+      330385639.9710644,
+      363125045.2790503,
+      400725569.57720613,
+      444677916.58362776,
+      496016946.8921115,
+      568361214.9217463,
+      670699411.3980495,
+      852809934.210464
+    ]
+  },
+  "prices": {
+    "corr_baseline": 0.312,
+    "corr_crisis": -0.533,
+    "corr_baseline_differenced": 0.002,
+    "corr_crisis_differenced": -0.092,
+    "brent_pre_crisis_avg": 66.03,
+    "brent_crisis_avg": 97.91,
+    "brent_crisis_peak": 138.21,
+    "brent_pct_increase": 48.3,
+    "brent_peak_pct_increase": 109.3
+  },
+  "recovery": {
+    "latest_30d_avg": 3.6,
+    "latest_30d_pct_of_normal": 4.8,
+    "monthly": [
+      {
+        "year_month": "2026-01",
+        "days": 31,
+        "avg_vessels": 56.32258064516129,
+        "pct_of_normal": 75.10481600941173
+      },
+      {
+        "year_month": "2026-02",
+        "days": 28,
+        "avg_vessels": 69.92857142857143,
+        "pct_of_normal": 93.24807973611671
+      },
+      {
+        "year_month": "2026-03",
+        "days": 31,
+        "avg_vessels": 2.774193548387097,
+        "pct_of_normal": 3.6993208343696504
+      },
+      {
+        "year_month": "2026-04",
+        "days": 30,
+        "avg_vessels": 4.966666666666667,
+        "pct_of_normal": 6.622931369749385
+      },
+      {
+        "year_month": "2026-05",
+        "days": 31,
+        "avg_vessels": 3.161290322580645,
+        "pct_of_normal": 4.215505136839834
+      },
+      {
+        "year_month": "2026-06",
+        "days": 30,
+        "avg_vessels": 10.7,
+        "pct_of_normal": 14.268194427446662
+      },
+      {
+        "year_month": "2026-07",
+        "days": 31,
+        "avg_vessels": 8.419354838709678,
+        "pct_of_normal": 11.227008578726497
+      },
+      {
+        "year_month": "2026-08",
+        "days": 16,
+        "avg_vessels": 3.8125,
+        "pct_of_normal": 5.0838776873495695
+      }
+    ]
+  }
+}

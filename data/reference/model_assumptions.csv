@@ -1,0 +1,28 @@
+parameter,value,unit,category,note,source
+hormuz_oil_flow_2024,20.3,million barrels per day,baseline,"Crude oil, condensate and petroleum products transiting Hormuz in 2024.",https://www.eia.gov/todayinenergy/detail.php?id=61002
+hormuz_share_global_liquids_consumption,20,percent,baseline,"Hormuz volume as a share of world petroleum liquids consumption.",https://www.eia.gov/todayinenergy/detail.php?id=61002
+hormuz_share_seaborne_oil_trade,25,percent,baseline,"Share of all seaborne traded oil passing through the strait.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+hormuz_share_global_lng_trade,20,percent,baseline,"Share of global LNG trade, dominated by Qatari exports.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+hormuz_crude_flow_q1_2025,20.4,million barrels per day,baseline,"Q1 2025 crude and petroleum liquids, used as the pre-crisis comparison quarter.",https://www.eia.gov/todayinenergy/detail.php?id=61002
+hormuz_crude_flow_q1_2026,14.6,million barrels per day,disruption,"Q1 2026 flows, down almost 30 percent year over year during the closure.",https://www.eia.gov/todayinenergy/detail.php?id=61002
+war_risk_premium_pre_crisis,0.125,percent of hull value per transit,insurance,"Standard Gulf war-risk rate before February 2026.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+war_risk_premium_peak,0.40,percent of hull value per transit,insurance,"Peak quoted rate during the closure. Rates rose four to six times within a week of the strikes.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+vlcc_extra_insurance_cost_per_transit,250000,USD per transit,insurance,"Additional war-risk cost for a very large crude carrier at crisis rates.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+vlcc_cargo_capacity,2000000,barrels,vessel,"Standard VLCC cargo size used to convert tanker counts into barrels.",https://www.eia.gov/todayinenergy/detail.php?id=61002
+cape_detour_extra_bunker_vlcc_low,400000,USD per voyage,rerouting,"Low end of additional fuel cost for a VLCC rerouted via the Cape of Good Hope.",https://gcaptain.com/tankers-face-million-dollar-detour-around-cape-of-good-hope/
+cape_detour_extra_bunker_vlcc_high,800000,USD per voyage,rerouting,"High end of additional fuel cost for a VLCC rerouted via the Cape of Good Hope.",https://gcaptain.com/tankers-face-million-dollar-detour-around-cape-of-good-hope/
+aframax_cape_incremental_cost,932905,USD per voyage,rerouting,"Incremental cost of routing an Aframax from Asia to NW Europe via the Cape.",https://lmitac.com/articles/cost-analysis-suez-vs-cape-for-crude-oil-shipping
+aframax_transit_days_normal,16,days,rerouting,"Asia to NW Europe transit time on the direct route.",https://lmitac.com/articles/cost-analysis-suez-vs-cape-for-crude-oil-shipping
+aframax_transit_days_cape,32,days,rerouting,"Same voyage routed around the Cape of Good Hope.",https://lmitac.com/articles/cost-analysis-suez-vs-cape-for-crude-oil-shipping
+gulf_to_us_extra_distance_via_cape,2700,nautical miles,rerouting,"Additional distance for a Gulf to US tanker voyage routed via the Cape.",https://lmitac.com/articles/cost-analysis-suez-vs-cape-for-crude-oil-shipping
+annual_round_trips_direct,6,voyages per year,rerouting,"Round trips a tanker completes per year on the direct route.",https://lmitac.com/articles/cost-analysis-suez-vs-cape-for-crude-oil-shipping
+annual_round_trips_via_cape,5,voyages per year,rerouting,"Round trips per year once rerouted, a 26 percent effective fleet capacity loss.",https://lmitac.com/articles/cost-analysis-suez-vs-cape-for-crude-oil-shipping
+suez_toll_low,30000,USD per transit,rerouting,"Low end of Suez Canal transit tolls, avoided when routing via the Cape.",https://blog.conquerornetwork.com/2026/07/06/suez-canal-vs-cape-route-comparing-cost-time-and-risk-in-2026/
+suez_toll_high,450000,USD per transit,rerouting,"High end of Suez Canal transit tolls for the largest vessels.",https://blog.conquerornetwork.com/2026/07/06/suez-canal-vs-cape-route-comparing-cost-time-and-risk-in-2026/
+brent_peak_2026,126,USD per barrel,market,"Peak Brent reported in press coverage of March 2026. Superseded in the analysis by the observed FRED daily series, which peaks at 138.21 on 2026-04-07 - the reported figure was the March high, not the eventual peak. Kept here as a cross-check on the price data.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+pipeline_bypass_saudi_east_west,5.0,million barrels per day,mitigation,"Saudi East-West pipeline capacity from Abqaiq to Yanbu on the Red Sea, bypassing Hormuz.",https://www.eia.gov/todayinenergy/detail.php?id=61002
+pipeline_bypass_uae_fujairah,1.8,million barrels per day,mitigation,"UAE Habshan to Fujairah pipeline, reaching the Gulf of Oman outside the strait.",https://www.eia.gov/todayinenergy/detail.php?id=61002
+brent_100_breach_date,2026-03-08,date,market,"Date Brent first closed above $100 in four years.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+ships_stranded_in_gulf,2000,vessels,disruption,"Vessels reported trapped inside the Persian Gulf as of 21 April 2026.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+mariners_stranded_in_gulf,20000,people,disruption,"Seafarers stranded aboard those vessels.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+confirmed_ship_attacks,64,incidents,disruption,"Confirmed or reported attacks on vessels between March and August 2026.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis

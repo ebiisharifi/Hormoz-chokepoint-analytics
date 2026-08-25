@@ -1,0 +1,30 @@
+{
+  "downloaded_at_utc": "2026-08-24T20:05:30+00:00",
+  "sources": {
+    "imf_portwatch": "https://portwatch.imf.org",
+    "fred": "https://fred.stlouisfed.org",
+    "world_bank_pink_sheet": "https://www.worldbank.org/en/research/commodity-markets"
+  },
+  "files": [
+    {
+      "name": "energy_prices_daily.csv",
+      "bytes": 288230,
+      "rows": 10599
+    },
+    {
+      "name": "portwatch_chokepoints_daily.csv",
+      "bytes": 8551913,
+      "rows": 77980
+    },
+    {
+      "name": "portwatch_chokepoints_reference.csv",
+      "bytes": 6776,
+      "rows": 28
+    },
+    {
+      "name": "worldbank_pinksheet_monthly.csv",
+      "bytes": 439383,
+      "rows": 792
+    }
+  ]
+}

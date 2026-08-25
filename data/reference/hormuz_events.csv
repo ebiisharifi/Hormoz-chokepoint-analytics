@@ -1,0 +1,15 @@
+event_date,phase,event_type,severity,headline,description,source
+2026-02-28,crisis,escalation,5,US and Israeli airstrikes on Iran,"Coordinated strikes on Iranian military targets begin. Iran responds by declaring the Strait of Hormuz closed to foreign shipping.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-03-01,crisis,attack,4,First merchant vessel struck,"The oil tanker Skylight is hit, killing two crew. Commercial operators begin holding vessels outside the strait.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-03-02,crisis,closure,5,IRGC formally confirms the closure,"Iran's Revolutionary Guard Corps confirms the strait is closed and threatens any vessel attempting passage.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-03-04,crisis,closure,5,IRGC claims full control of the waterway,"Iran states it controls transit through the strait outright.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-03-08,crisis,market,4,Brent crude passes $100 a barrel,"First time in four years. March 2026 records the largest single-month crude price increase of the crisis.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-03-19,crisis,escalation,4,US air campaign to reopen the strait begins,"US forces start sustained strikes on Iranian targets with the stated aim of reopening the waterway.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_campaign
+2026-03-27,crisis,policy,4,Iran bars ships tied to US and allied ports,"Vessels travelling to or from US, Israeli and allied ports are prohibited from transiting.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-04-08,truce,de-escalation,3,Temporary ceasefire agreed,"A ceasefire intended to reopen the strait is announced but collapses within hours.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-04-13,crisis,escalation,4,US Navy blockades Iranian ports,"Naval blockade and mine-clearing operations begin.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-04-21,crisis,impact,4,Around 2000 ships reported stranded in the Gulf,"Roughly 20,000 mariners and 2,000 vessels are reported trapped inside the Persian Gulf.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-05-05,crisis,policy,3,Persian Gulf Strait Authority established,"Iran sets up a body to regulate and licence transits through the strait.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-06-17,truce,reopening,2,Memorandum signed to end the war,"A memorandum between the US and Iranian presidents is signed. The strait is nominally reopened toll-free, but traffic stays far below normal.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-06-20,truce,closure,4,Iran recloses the strait,"Iran reverses course days after the memorandum, citing violations.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis
+2026-07-08,crisis,escalation,4,Interim truce collapses,"Iranian attacks on commercial shipping resume and the truce breaks down.",https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis

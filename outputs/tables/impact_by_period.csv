@@ -1,0 +1,5 @@
+period_name,period_type,days,avg_vessels,avg_tankers,pct_vs_baseline,lost_transits
+Closure,crisis,109,3.963302752293578,1.6697247706422018,-94.71503044443372,7742.0
+Pre-crisis baseline,baseline,2615,74.99196940726577,44.98814531548757,0.0,0.0
+Renewed closure,crisis,40,4.125,1.425,-94.49941102680211,2835.0
+Truce and partial reopening,truce,21,20.476190476190474,10.428571428571429,-72.69548907965257,1145.0
